@@ -1,0 +1,6 @@
+{
+  "name": "pdca-strict-review",
+  "description": "PDCA 嚴格審查與錯誤追蹤系統。包含一票否決標準、降級規則、錯誤株追蹤、系統性盲點偵測。適用於 Real Estate / Trade / Translation 訓練後審查。",
+  "version": "1.0.0",
+  "author": "Chris"
+}

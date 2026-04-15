@@ -1,0 +1,11 @@
+{
+  "name": "translation-pdca-trainer",
+  "description": "國際貿易專業翻譯 PDCA 自主訓練系統。繁中/英文/西文互譯，貿易/產業/製造/供應鏈領域。目標：每天都要變得更強。",
+  "version": "1.0.0",
+  "author": "Zeo",
+  "rounds_per_session": 10,
+  "target_avg": 93,
+  "languages": ["繁中", "英文", "西文"],
+  "domains": ["貿易", "產業術語", "國際貿易", "製造業", "供應鏈"],
+  "source": "Zeo Translation Training v1"
+}

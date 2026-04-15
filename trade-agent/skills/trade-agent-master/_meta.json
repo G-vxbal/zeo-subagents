@@ -1,0 +1,9 @@
+{
+  "name": "trade-agent-master",
+  "description": "國際貿易專業技能 — 從5輪STRICT MODE訓練中提煉的永久規則與高頻錯誤索引。涵蓋UCP600/Incoterms/L/C Soft Clause/Amendment/BEC。",
+  "version": "1.0.0",
+  "author": "Zeo",
+  "source": "STRICT MODE × 5 ROUNDS 自主訓練",
+  "rules": 8,
+  "tags": ["trade", "L/C", "UCP600", "Incoterms", "BEC", "advanced"]
+}

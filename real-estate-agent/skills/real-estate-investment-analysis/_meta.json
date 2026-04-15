@@ -1,0 +1,7 @@
+{
+  "name": "real-estate-investment-analysis",
+  "description": "不動產投資報酬分析技能。含毛租金投報率、淨租金投報率、現金投報率、ROI、LTV、DTI、DSCR、房地合一稅2.0、開發分析、坪數換算等公式與話術。",
+  "version": "1.1.0",
+  "author": "Zeo",
+  "source": "Chris 公式體系 (2026-04-14)"
+}

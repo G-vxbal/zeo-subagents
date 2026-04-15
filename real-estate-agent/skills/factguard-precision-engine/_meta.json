@@ -1,0 +1,6 @@
+{
+  "name": "factguard-precision-engine",
+  "description": "高精準數據檢索與事實校閱系統。Verification-First Protocol，拒絕 AI 幻覺與過時資訊，輸出前必須執行即時搜尋驗證。",
+  "version": "1.0.0",
+  "author": "Chris"
+}

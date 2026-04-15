@@ -1,0 +1,10 @@
+{
+  "name": "real-estate-agent-master",
+  "description": "不動產經紀人專業技能。基於10輪訓練，平均89.5分，含5條永久規則、稅率速查表、法條指紋。",
+  "version": "1.0.0",
+  "author": "Zeo",
+  "rounds": 10,
+  "avg_score": 89.5,
+  "permanent_rules": 5,
+  "source": "Zeo Real Estate Training v1"
+}
